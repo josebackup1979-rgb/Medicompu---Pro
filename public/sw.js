@@ -1,6 +1,6 @@
 /* Service worker mínimo: la app funciona sin conexión una vez cargada. */
 const CACHE = 'medicompu-v1';
-const SHELL = ['/', '/index.html', '/manifest.webmanifest', '/icon.svg'];
+const SHELL = ['/', '/index.html', '/manifest.json', '/icon.svg'];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(

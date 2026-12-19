@@ -1,9 +1,11 @@
 import { useState } from 'react';
 import { Link, useLocation, useParams } from 'react-router-dom';
 import ItemsEditor from '../components/ItemsEditor';
+import ReportActions from '../components/ReportActions';
 import { StatusBadge, WarrantyBadge } from '../components/StatusBadge';
 import { EQUIPMENT_LABEL, KIND_LABEL, WARRANTY_LABEL } from '../lib/labels';
 import { orderTotal, warrantyEnd } from '../lib/orders';
+import { buildOrderPDF, orderShareText } from '../lib/pdf';
 import { useData } from '../lib/store';
 import type { Order, Warranty, WarrantyKind } from '../lib/types';
 import { fmtDate, fmtDateTime, money, todayISO, uid } from '../lib/util';
@@ -119,6 +121,19 @@ export default function OrderDetail() {
           <input value={obs} onChange={(e) => setObs(e.target.value)} placeholder="Agregar avance u observación…" />
           <button className="btn" type="submit" disabled={!obs.trim()}>Agregar</button>
         </form>
+      </div>
+
+      <div className="card no-print">
+        <h2>Informe en PDF</h2>
+        <p className="muted small">Incluye cliente, equipo, conceptos, informe técnico, garantía y observaciones.</p>
+        <ReportActions
+          build={() => buildOrderPDF(db, order)}
+          version={`${order.updatedAt}|${client.name}|${client.phone}|${db.settings.businessName}`}
+          title={`Informe ${order.code} - ${biz}`}
+          text={orderShareText(db, order)}
+          phone={client.phone}
+          email={client.email}
+        />
       </div>
 
       {order.status === 'en_proceso' ? (

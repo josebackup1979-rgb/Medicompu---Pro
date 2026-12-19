@@ -28,7 +28,10 @@ export default function Orders() {
           <h1>Atenciones</h1>
           <p className="muted">{db.orders.length} en total</p>
         </div>
-        <Link to="/nueva" className="btn primary">➕ Nueva atención</Link>
+        <div className="btn-row">
+          <Link to="/informes" className="btn">📑 Informe</Link>
+          <Link to="/nueva" className="btn primary">➕ Nueva atención</Link>
+        </div>
       </div>
 
       <div className="card">

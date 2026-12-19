@@ -16,6 +16,7 @@ Stack: **Vite + React 19 + TypeScript**, sin backend. Los datos se guardan en `l
 | 6. Historial y garantías | **Consulta** (por código, DNI/RUC o nombre) y ficha del cliente (equipos, servicios, repuestos y vigencia de garantías) |
 | Dashboard | **Panel**: en proceso, listos para entrega, ventas del día, garantías vigentes |
 | Catálogo editable | **Catálogo** (servicios y suministros con precios base) |
+| Informes PDF | Botón **Informe en PDF** en cada atención y página **Informe** (por rango de fechas): descargar, compartir (menú nativo del celular), WhatsApp o correo |
 | Respaldo | **Ajustes**: exportar/importar JSON, exportar CSV, datos de ejemplo |
 
 Extras: estado **Entregado** (cierra el ciclo después de “Listo”), impresión de la orden (🖨️), instalable en celular/PC y funcionamiento sin conexión.
@@ -23,6 +24,8 @@ Extras: estado **Entregado** (cierra el ciclo después de “Listo”), impresi�
 > ⚠️ Los **precios del catálogo y los días de garantía (30 mano de obra / 90 repuestos)** son valores referenciales. Cámbialos en *Catálogo* y *Ajustes*.
 >
 > **Ventas del día** = suma del total de las atenciones que pasaron a “Listo” hoy.
+
+> **Compartir el PDF:** en celulares compatibles, el botón *Compartir* abre el menú nativo con el PDF adjunto (WhatsApp, Gmail…). Los botones *WhatsApp* y *Correo* abren el mensaje ya redactado al cliente y descargan el PDF para adjuntarlo (WhatsApp y los enlaces de correo no permiten adjuntar archivos automáticamente desde una web).
 
 ## Ejecutar en local
 

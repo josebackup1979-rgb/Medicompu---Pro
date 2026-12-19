@@ -7,6 +7,7 @@ import Dashboard from './pages/Dashboard';
 import Lookup from './pages/Lookup';
 import NewOrder from './pages/NewOrder';
 import OrderDetail from './pages/OrderDetail';
+import Reports from './pages/Reports';
 import Orders from './pages/Orders';
 import SettingsPage from './pages/SettingsPage';
 
@@ -48,6 +49,7 @@ export default function App() {
           <Route path="/clientes" element={<Clients />} />
           <Route path="/clientes/:id" element={<ClientDetail />} />
           <Route path="/consulta" element={<Lookup />} />
+          <Route path="/informes" element={<Reports />} />
           <Route path="/catalogo" element={<CatalogPage />} />
           <Route path="/ajustes" element={<SettingsPage />} />
           <Route

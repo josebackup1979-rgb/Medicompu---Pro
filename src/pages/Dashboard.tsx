@@ -29,7 +29,10 @@ export default function Dashboard() {
           <h1>Panel de control</h1>
           <p className="muted">Resumen operativo de {db.settings.businessName || 'Medicompu'}.</p>
         </div>
-        <Link to="/nueva" className="btn primary">➕ Nueva atención</Link>
+        <div className="btn-row">
+          <Link to="/informes" className="btn">📑 Informe</Link>
+          <Link to="/nueva" className="btn primary">➕ Nueva atención</Link>
+        </div>
       </div>
 
       <div className="grid cols-4" style={{ marginBottom: '1rem' }}>
